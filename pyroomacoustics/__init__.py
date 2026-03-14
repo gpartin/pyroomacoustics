@@ -129,6 +129,7 @@ from . import phase, transform
 from .acoustics import *
 from .beamforming import *
 from .directivities import *
+from .dispersive_material import DispersiveMaterial
 from .metrics import *
 from .multirate import *
 from .parameters import *
